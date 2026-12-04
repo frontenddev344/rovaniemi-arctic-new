@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="refresh" content="3; url=./">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Redirecting - Rovaniemi Arctic Retreat</title>
+</head>
+<body>
+  <p>Redirecting to the Arctic Retreat home page...</p>
+  <script>
+    (() => {
+      const path = window.location.pathname;
+      const repoSegment = "/rovaniemi-arctic/";
+      const target = path.toLowerCase().includes(repoSegment)
+        ? window.location.origin + repoSegment
+        : window.location.origin + "/";
+      window.location.replace(target);
+    })();
+  </script>
+</body>
+</html>
